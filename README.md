@@ -46,11 +46,13 @@ A controlled empirical comparison of **Denoising Diffusion Models** (linear-$\be
 
 ### 1. Environment Setup
 
-Install PyTorch (with CUDA for GPU acceleration) and core dependencies, plus `torch-fidelity` for FID/KID evaluation:
+Install PyTorch (with CUDA for GPU acceleration) and core dependencies, setting up the experiment environment, plus `torch-fidelity` for FID/KID evaluation:
 
 ```bash
 pip install torch torchvision pyyaml pillow matplotlib
 pip install -r scripts/requirements-evaluate.txt
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+pip install -r requirements.txt
 ```
 
 ### 2. Training
